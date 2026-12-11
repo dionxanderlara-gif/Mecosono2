@@ -1,10 +1,10 @@
 import card from "./card.jsx"
-import navbar from "./box.jsx"
+import navbar from "./navbar.jsx"
 function App() {
       return (
       <>
             <navbar />
-            <box />
+            <card />
       </>
       )
 }
