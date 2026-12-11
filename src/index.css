@@ -1,4 +1,4 @@
-.card {
+.box {
   border: 5px solid #000;
   border-radius: 10px;
   box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
@@ -7,4 +7,18 @@
   text-align: center;
   max-width: 600px;
   display:inline-block;
+}
+.body {
+  background-image:url(assets/DSCF6417.JPG);
+  background-size: cover;
+  background-position:center;
+  background-repeat:no-repeat;
+  min-height:100vh;
+}
+
+.box .box-title {
+  font-family: 'Arial', sans-serif;
+  font-size: 24px;
+  margin-bottom: 5px;
+  color:rgb(12, 12, 12);
 }

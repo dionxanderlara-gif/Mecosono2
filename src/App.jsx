@@ -1,7 +1,11 @@
-import booking from "./booking.css"
+import card from "./card.jsx"
+import navbar from "./box.jsx"
 function App() {
       return (
-        <booking></booking>
+      <>
+            <navbar />
+            <box />
+      </>
       )
 }
 
