@@ -1,12 +1,16 @@
-import card from "./card.jsx"
-import navbar from "./navbar.jsx"
+import Card from './card.jsx';
+
+
 function App() {
-      return (
-      <>
-            <navbar />
-            <card />
-      </>
-      )
+    return (
+        <div>
+            
+           <Card />
+          
+        </div>
+       
+
+    );
 }
 
-export default App
+export default App;

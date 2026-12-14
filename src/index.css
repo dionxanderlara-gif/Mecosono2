@@ -1,24 +1,73 @@
+
+Body {
+  background-image:url(src/assets/UntitledDesign.jpg);
+  background-size: cover;
+  background-position:center;
+  background-repeat:no-repeat;
+}
+
+
 .card {
-  border: 5px solid #000;
-  border-radius: 10px;
+  border-radius: 30px;
   box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
   padding: 100px;
   margin: 90px;
   text-align: center;
   max-width: 600px;
   display:inline-block;
+  background-color: rgba(255, 255, 255, 0.61);
+  align-items: center;
 }
-.body {
-  background-image:url(assets/DSCF6417.JPG);
-  background-size: cover;
-  background-position:center;
-  background-repeat:no-repeat;
-  min-height:100vh;
+label {
+  display: flex;
+
+  align-items: center;
+  font-family: Hahmlet, serif;
+  font-size: 25px;
+
+  color: #050505;
+  font-weight: bold;
+}
+h1 {
+  font-family: Hahmlet, serif;
+  font-size: 60px;
+  text-align: center;
+  color: #0e0d0d;
+  font-weight: bold;
+}
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+input[type="time"],
+select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 50px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  border: 1px solid #0c0c0c;
+ 
+  
 }
 
-.card .card-title {
-  font-family: 'Arial', sans-serif;
-  font-size: 24px;
-  margin-bottom: 5px;
-  color:rgb(12, 12, 12);
+button {
+  background-color: #333333;
+  color: rgb(245, 244, 247);
+  padding: 10px 20px;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  font-family: Hahmlet, serif;
+  font-size: 30px;
+  margin-top: 50px
+}
+
+p {
+  font-family: inherit;
+
+}
+h2 {
+  font-weight: bold;
+  font-family:Hahmlet, serif;
 }
