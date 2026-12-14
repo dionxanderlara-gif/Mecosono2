@@ -1,19 +1,31 @@
+<<<<<<< HEAD
 import { useState } from 'react'
+=======
+>>>>>>> a65569b4a1c65c6c092d338f8231a960bc32898f
 import './App.css'
 
 function homepage() {
 
   return (
+<<<<<<< HEAD
 
     <body>
   <h1>Mecosono</h1>
 
+=======
+   <body>
+
+>>>>>>> a65569b4a1c65c6c092d338f8231a960bc32898f
 <nav>
   <a href="#">Home</a>
   <a href="#">Collection</a>
   <a href="#">Booking</a>
 </nav>
+<<<<<<< HEAD
 -- navigation bar--
+=======
+
+>>>>>>> a65569b4a1c65c6c092d338f8231a960bc32898f
 
 <h1>Mecosono</h1>
 <h2>"Facere, Prodere, Animare,"</h2>
