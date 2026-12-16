@@ -1,5 +1,3 @@
-
-
 function ConfirPage() {
     return (
         <div className="confirmation-page">

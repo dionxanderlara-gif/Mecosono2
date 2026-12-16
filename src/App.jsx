@@ -1,17 +1,13 @@
 import Card from "./card.jsx";
-import Header from "./Header.jsx";
-
+import Text from "./text.jsx";
+import Header from "./Header";
 
 function App() {
   return (
     <div>
       <Header />
       <Card />
-
-      <header />
-
-      
-
+      <Text />
     </div>
   );
 }
