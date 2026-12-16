@@ -1,4 +1,4 @@
-
+@import "tailwindcss";
 Body {
   background-image:url(src/assets/UntitledDesign.jpg);
   background-size: cover;

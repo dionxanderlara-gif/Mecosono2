@@ -1,12 +1,14 @@
 import Card from "./card.jsx";
 import React, { useState } from "react";
+import Header from "./Header";
 
 function App() {
   const [useButton, setUseButton] = useState(false);
   return (
     <div>
+      <Header />
       <Card />
-
+      
       <button onClick={() => setUseButton(true)} className="confirm">
         Confirm Booking
       </button>

@@ -1,7 +1,7 @@
 function card() {
   return (
     <div className="card">
-      <h1 className="card-title">Booking an Event</h1>
+      <h1>Booking an Event</h1>
       <label for="name">Name:</label>
       <input type="text" id="name" name="name" required />
       <label for="occasion">Occasion:</label>
