@@ -1,5 +1,5 @@
 import Card from "./card.jsx";
-import Text from "./text.jsx";
+
 import Header from "./Header";
 
 function App() {
@@ -7,7 +7,6 @@ function App() {
     <div>
       <Header />
       <Card />
-      <Text />
     </div>
   );
 }
