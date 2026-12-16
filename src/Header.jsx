@@ -1,4 +1,4 @@
-import MecoLogo from './assets/mecosono-logo-with-text.jpg';
+import MecoLogo from 'src/assets/mecosono-hd-logo-transparent-with-white-circle.png';
 
 function Header(){
     return(
