@@ -1,24 +1,57 @@
-function card() {
+import React, { useState } from "react";
+
+export default function card() {
+  const [useButton, setUseButton] = useState(false);
+   const [text, setText] = useState("");
   return (
     <div className="card">
       <h1>Booking an Event</h1>
-      <label for="name">Name:</label>
+     
       <input type="text" id="name" name="name" required />
-      <label for="occasion">Occasion:</label>
+      <label className="occasion">Occasion:</label>
       <input type="text" id="occasion" name="occasion" required />
+      
       <label for="time">Time:</label>
       <input type="time" id="time" name="time" required />
+
       <label for="date">Date:</label>
       <input type="date" id="date" name="date" required />
+
       <label for="address">Address:</label>
       <input type="text" id="address" name="address" required />
       <label for="email">Email/Phone Number:</label>
       <input type="email" id="email" name="email" required />
-      <label for="message">Message/Request:</label>
-      <input type="text" id="Message/Request" name="message" />
 
-      
+      <label for="message">Message/Request:</label>
+      <input type="text" id="Message/Request" name="message" required />
+
+      <button onClick={() => setUseButton(true)} className="confirm">
+        Confirm Booking
+      </button>
+      {useButton && (
+        <div className="popup-overlay" onClick={() => setUseButton(false)}>
+          <div className="popup-card" onClick={(e) => e.stopPropagation()}>
+            <button className="close-btn" onClick={() => setUseButton(false)}>
+              &times;
+            </button>
+
+            <h1>Mecosono Booking Confirmation</h1>
+
+            <h2>Booking Details</h2>
+
+            <p>Client's Name: {name}</p>
+            <p>Occasion: Birthday Party</p>
+            <p>Time: 6:00 PM</p>
+            <p>Date: 2023-07-15</p>
+            <p>Address: 123 Main Street, Cityville</p>
+            <p>Email/Phone Number: Not provided</p>
+
+            <button className="action-btn" onClick={() => setUseButton(false)}>
+              Confirm
+            </button>
+          </div>
+        </div>
+      )}
     </div>
   );
 }
-export default card;
