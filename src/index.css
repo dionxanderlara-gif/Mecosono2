@@ -20,14 +20,47 @@ html, body {
   box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
   padding: 50px;
   height: 750px;
-  margin-left: 601px;
+  margin-left: 650px;
+  margin-top: 50px;
   text-align: center;
-  max-width: 550px;
+  max-width: 1000px;
   display:inline-block;
   background-color: rgba(255, 255, 255, 0.61);
   align-items: center;
   justify-content: center;
 }
+
+@keyframes slideUpAnimation {
+  0% { transform: translateY(100px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+.card {
+  animation-name: slideUpAnimation;
+  animation-duration: 1.6s;
+  animation-timing-function: ease;
+  animation-delay: 0.6s;
+  animation-iteration-count: 1;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+}
+
+@keyframes slideUpAnimation {
+  0% { transform: translateY(100px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+.text {
+  animation-name: slideUpAnimation;
+  animation-duration: 1.6s;
+  animation-timing-function: ease;
+  animation-delay: 0.6s;
+  animation-iteration-count: 1;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+}
+
+
 label {
   display: flex;
 
@@ -61,14 +94,7 @@ select {
   
 }
 
-p {
-  font-family: inherit;
 
-}
-h2 {
-  font-weight: bold;
-  font-family:Hahmlet, serif;
-}
 
 .popup-overlay {
   position: fixed;
@@ -129,7 +155,8 @@ h2 {
   cursor: pointer;
   font-family: Hahmlet, serif;
   font-size: 30px;
-  margin-top: 80px;
+  margin-top: 40px;
+  justify-content: center;
   
 }
 .action-btn {
@@ -142,4 +169,25 @@ h2 {
   font-family: Hahmlet, serif;
   font-size: 30px;
  
+}
+
+
+.text1 {
+  position: absolute ;
+           
+  margin-bottom:-300px;
+  
+  
+  color:aliceblue;
+  font-family: Hahmlet, serif;
+
+}
+.text {
+    position: absolute ;
+           
+  margin-top:auto;
+  
+  
+  color:aliceblue;
+  font-family: Hahmlet, serif;
 }
