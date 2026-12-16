@@ -39,11 +39,12 @@ label {
   font-weight: bold;
 }
 h1 {
-  font-family: Hahmlet, serif;
-  font-size: 50px;
+font-size: 50px;
   text-align: center;
   color: #0e0d0d;
   font-weight: bold;
+    font-family: Hahmlet, serif;
+  
 }
 input[type="text"],
 input[type="email"],
@@ -67,6 +68,7 @@ p {
 }
 h2 {
   font-weight: bold;
+  font-size: 30px;
   font-family:Hahmlet, serif;
 }
 
@@ -87,10 +89,9 @@ h2 {
 .popup-card {
   background: rgba(255, 255, 255, 0.699);
   padding: 24px;
-  border-radius: 12px;
-  width: 200%;
+  border-radius: 12px;  
   height: 80%;
-  max-width: 400px;
+  max-width: 600px;
   position: relative;
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
   animation: popIn 0.2s ease-out;
@@ -137,9 +138,49 @@ h2 {
   color: rgb(245, 244, 247);
   padding: 10px 20px;
   border: none;
-  border-radius: 50px;
+  border-radius: 30px;
   cursor: pointer;
   font-family: Hahmlet, serif;
-  font-size: 30px;
- 
+  font-size: 20px;
+  justify-content: center;
+  align-items: center;
+  margin-top: 30px;
+    
+
+}
+.action-btn:hover {
+  background-color: #616161;
+  
+}
+.action-btn:active {
+  transform: scale(0.90);
+}
+.action-btn1 {
+  background-color: #333333;
+  color: rgb(245, 244, 247);
+  padding: 10px 20px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-family: Hahmlet, serif;
+  font-size: 20px;
+  justify-content: center;
+  align-items: center;
+  margin-top: 30px;
+  margin-right: 10px;
+    
+
+}
+.action-btn1:hover {
+  background-color: #616161;
+  
+}
+.action-btn1:active {
+  transform: scale(0.90);
+}
+p{
+text-align: justify;
+line-height : 3;
+margin-left: 30px;
+font-size: 20px;
 }

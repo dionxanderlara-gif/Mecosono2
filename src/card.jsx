@@ -1,16 +1,17 @@
 import React, { useState } from "react";
-
+    
 export default function card() {
   const [useButton, setUseButton] = useState(false);
-   const [text, setText] = useState("");
   return (
     <div className="card">
       <h1>Booking an Event</h1>
-     
+
+      <label for="name">Name:</label>
       <input type="text" id="name" name="name" required />
+
       <label className="occasion">Occasion:</label>
       <input type="text" id="occasion" name="occasion" required />
-      
+
       <label for="time">Time:</label>
       <input type="time" id="time" name="time" required />
 
@@ -39,13 +40,16 @@ export default function card() {
 
             <h2>Booking Details</h2>
 
-            <p>Client's Name: {name}</p>
+            <p>Client's Name: John Doe</p>
             <p>Occasion: Birthday Party</p>
             <p>Time: 6:00 PM</p>
             <p>Date: 2023-07-15</p>
             <p>Address: 123 Main Street, Cityville</p>
-            <p>Email/Phone Number: Not provided</p>
 
+            <p>Email/Phone Number: Not provided</p>
+            <button className="action-btn1" onClick={() => setUseButton(false)}>
+              Cancel
+            </button>
             <button className="action-btn" onClick={() => setUseButton(false)}>
               Confirm
             </button>
