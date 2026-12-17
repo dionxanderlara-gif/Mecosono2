@@ -8,7 +8,8 @@
 }
 
 body {
-  font-family: Arial, sans-serif;
+  font-family: 'Montserrat', sans-serif;
+  color: #f5f5f9;
   background-color: #414141;
 }
 
@@ -27,22 +28,29 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 20px 0;
-  margin-bottom: 60px;
+  padding: 25px 0;
+  margin-bottom: 75px;
 }
 
 .logo {
-  font-size: 24px;
-  font-weight: bold;
+  font-family: 'Playfair Display', serif;
+  font-size: 30px;
+  font-weight: 500;
+  letter-spacing: 1px;
   color: white;
 }
 
 .nav-links {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  transition: opacity 0.3s ease;
   display: flex;
-  gap: 30px;
+  gap: 35px;
 }
 
-.nav-links a {
+.nav-links a:hover {
+  opacity: 0.6;
   color: white;
   font-size: 14px;
   text-decoration: none;
@@ -53,16 +61,21 @@ body {
   width: 100%;
 }
 
+
 .page-title {
-  background-color: #999999;
-  color: #000;
-  width: 500px;
-  margin: 0 auto 60px;
-  padding: 10px;
+  width: fit-content;
+  margin: 0 auto 25px;
+  padding: 0;
+  background: transparent;
+  color: #f5f1e9;
+  border-radius: 0;
   text-align: center;
-  border-radius: 50px;
-  font-size: 50px;
+  font-family: 'Playfair Display', serif;
+  font-size: 54px;
+  font-weight: 400;
+  letter-spacing: 1px;
 }
+
 
 
 
@@ -176,4 +189,75 @@ body {
     width: 100%;
     font-size: 28px;
   }
+}
+
+
+/* CARD DESCRIPTION DESIGN */
+
+.flip-card-back {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 30px;
+  background-color: #222222;
+  color: #ffffff;
+}
+
+.flip-card-back h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 27px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+  line -height: 1.3;
+}
+
+.description-divider {
+  width: 55px;
+  height: 3px;
+  background-color: #c99a58;
+  margin-bottom: 25px;
+}
+
+.flip-card-back p {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: 0.3px;
+  line-height: 1.8;
+  margin-bottom: 18px;
+}
+
+.flip-hint {
+  margin-top: auto;
+  font-size: 10px !important;
+  letter-spacing: 2px;
+  opacity: 0.6;
+}
+
+
+
+.collection-intro {
+  text-align: center;
+  margin-bottom: 70px;
+}
+
+.collection-intro p {
+  font-size: 11px;
+  letter-spacing: 2px;
+  line-height: 2.2;
+  color: #d0c9bd;
+}
+
+
+.description-divider {
+  background-color: #c4a477;
+}
+
+
+.front-hint {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 10px;
+  letter-spacing: 2px;
 }

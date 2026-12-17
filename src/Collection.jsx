@@ -170,16 +170,18 @@ function Collection() {
           Our Collections
         </h1>
 
-        <center><h3> Discover our latest collections </h3></center>
-        <center><h3>  Click on a card to see more details </h3></center>
-        <center><p>Hover over a card to see the details</p></center>
-        
-        <br></br>
-        <br></br>
-        <br></br>
-        <br></br>
-        <br></br>
-        <br></br>
+
+<div className="collection-intro">
+  <p>
+    A CURATED SELECTION OF MUSIC, STORIES
+    AND EXPERIENCES.
+  </p>
+  <p>
+    DISCOVER THE WORLD OF MECOSONO.
+  </p>
+</div>
+
+
         
 
         <div className="collection-grid">
@@ -202,17 +204,19 @@ function Collection() {
                 </div>
 
 
-                <div className="flip-card-back">
-                  <h2>{item.title}</h2>
 
-                  <p>{item.description}</p>
+        <div className="flip-card-back">
 
-                  <p>{item.details}</p>
+            <h2>{item.title}</h2>
+            <div className="description-divider"></div>
+            <p>{item.description}</p>
+            <p>{item.details}</p>
+            <p className="flip-hint">
+              CLICK TO RETURN
+            </p>
 
-                  <p className="flip-hint">
-                    Click to see poster
-                  </p>
-                </div>
+</div>
+
 
               </div>
             </div>
