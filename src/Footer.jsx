@@ -6,7 +6,7 @@ import { FaLocationDot } from "react-icons/fa6";
 
 function Footer(){
     return(
-        <footer className="bg-black text-white h-25 p-5 justify-center">
+        <footer className="bg-black text-white h-25 p-5 justify-center grid-cols-3">
             <div className="grid-cols-3 flex items-start justify-start text-right gap-2 flex justify-center">
                 <h3 className="grid grid-cols-[25px_1fr] "><MdEmail className="flex items-start justify-start text-right" />mecosono@gmail.com</h3>
                 <h3 className="grid grid-cols-[25px_1fr]"><BsFillTelephoneFill className="mr-2" />telephone (+63 2) 8285 2163</h3>
