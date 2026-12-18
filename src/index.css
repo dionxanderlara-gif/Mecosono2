@@ -1,1 +1,10 @@
 @import "tailwindcss";
+
+@font-face {
+    font-family: ultra;
+    src: url(../public/CedarvilleCursive-Regular.ttf);
+}
+
+.ultra {
+    font-family: ultra;
+}
