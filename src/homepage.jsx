@@ -1,11 +1,7 @@
-
-
 function Homepage() {
   return (
     <div className="min-h-screen bg-[#111111] text-white">
 
-
-      
       <nav className="fixed top-0 left-0 z-50 flex w-full justify-end items-center pr-45 gap-8 border-b border-white/10 bg-[#111111] p-6">
         <a href="#" className="hover:text-white text-2xl text-right pr-10">Home</a>
         <a href="#" className="hover:text-white text-2xl text-right pr-10">Collection</a>
@@ -109,7 +105,6 @@ function Homepage() {
   );
 }
 
-Import.css
 export default Homepage;
 
 

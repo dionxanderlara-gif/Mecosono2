@@ -1,18 +1,14 @@
-import Header from './Header.jsx'
-import Footer from './Footer.jsx'
-import Content from './homepage.jsx'
+import HomePage from './homepage.jsx'
 
 
 function App() {
 
   return (
     <>
-      <Header/>
-      <Content/>
-      <Footer/>
+      <HomePage />
     </>
   );
 
 }
 
-export default App
+export default App;
