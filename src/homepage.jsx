@@ -53,7 +53,7 @@ function Homepage() {
             Philippines.
 </p>
 <p>
-             MECOSONO1 is a Chamber Orchestra and Band formed with the goal of
+             MECOSONO is a Chamber Orchestra and Band formed with the goal of
             establishing a Performing Arts Institute strong in the classical,
             modern and contemporary forms of music and other performing arts.
             The Mecosono concept was contemplated in 2017 and was formally
@@ -109,7 +109,7 @@ function Homepage() {
   );
 }
 
-
+Import.css
 export default Homepage;
 
 
