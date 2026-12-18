@@ -19,16 +19,15 @@ Body {
   border-radius: 30px;
   box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
   padding: 50px;
-  height: 750px;
+  height: 770px;
   margin-left: 650px;
-   margin-top: 50px;
+   margin-top: 30px;
   text-align: center;
   max-width: 1000px;
   display:inline-block;
   background-color: rgba(255, 255, 255, 0.61);
   align-items: center;
   justify-content: center;
-  
   animation-name: slideUpAnimation;
   animation-duration: 1.6s;
   animation-timing-function: ease;
@@ -38,13 +37,23 @@ Body {
   
 
 }
+
+@font-face {
+  font-family: ultra;
+  src: url(../public/CedarvilleCursive-Regular.ttf);
+}
+
+.ultra {
+  font-family: ultra;
+}
+
 label {
   display: flex;
 
   align-items: center;
-  font-family: Hahmlet, serif;
-  font-size: 15px;
 
+  font-size: 20px;
+  font-family: Hahmlet, serif;
   color: #050505;
   font-weight: bold;
 }
@@ -77,18 +86,21 @@ select {
   margin-top: 3px;
   margin-bottom: 10px;
   border: 1px solid #0c0c0c;
- 
+
   
 }
 
 p {
-  font-family: inherit;
+  font-family: Hahmlet, serif;
+  font-weight: bold;
+  margin-top:15px;
 
 }
 h2 {
   font-weight: bold;
   font-size: 30px;
   font-family:Hahmlet, serif;
+  margin-top:15px;
 }
 
 .popup-overlay {
@@ -96,7 +108,7 @@ h2 {
   top: 0;
   left: 0;
   width: 100vw;
-  height: 100vh;
+  height: 103vh;
   background-color: rgba(0, 0, 0, 0.5);
   display: flex;
   justify-content: center;
@@ -108,7 +120,7 @@ h2 {
 
 
 .popup-card {
-  background: rgba(255, 255, 255, 0.699);
+  background: rgb(255, 255, 255);
   padding: 24px;
   border-radius: 12px;  
   height: 80%;
@@ -150,22 +162,23 @@ h2 {
   border-radius: 50px;
   cursor: pointer;
   font-family: Hahmlet, serif;
-  font-size: 30px;
-  margin-top: 40px;
+  font-size: 25px;
+  margin-top: 15px;
+  font-family: Hahmlet, serif;
   
 }
 .action-btn {
   background-color: #333333;
   color: rgb(245, 244, 247);
-  padding: 10px 20px;
+  padding: 10px 40px;
   border: none;
   border-radius: 30px;
   cursor: pointer;
   font-family: Hahmlet, serif;
-  font-size: 20px;
+  font-size: 25px;
   justify-content: center;
   align-items: center;
-  margin-top: 30px;
+  margin-top: 15px;
     
 
 }
@@ -179,15 +192,16 @@ h2 {
 .action-btn1 {
   background-color: #333333;
   color: rgb(245, 244, 247);
-  padding: 10px 20px;
+  padding: 10px 40px;
   border: none;
   border-radius: 30px;
   cursor: pointer;
   font-family: Hahmlet, serif;
-  font-size: 20px;
+  font-size: 25px;
+  font-weight:30px;
   justify-content: center;
   align-items: center;
-  margin-top: 30px;
+  margin-top: 15px;
   margin-right:30px;
     
 
@@ -202,19 +216,29 @@ h2 {
 }
 p{
   text-align: justify;
-  line-height : 3;
-  margin-left: 30px;
+  line-height:300%;
   font-size: 20px;
+  padding-top: -20%;
+   text-indent: 10px;
+   font-family: Hahmlet, serif;
+   font-weight: bold;
+  
 }
 .text1 {
-  
+
   color:aliceblue;
   font-family: Hahmlet, serif;
+   line-height: 100%;
+    font-family: ultra;
+  src: url(../public/CedarvilleCursive-Regular.ttf);
+  font-size:70px;
 }
 .text {
-  bottom:-4%;
+  bottom:8%;
   position: absolute ;
   color:aliceblue;
   font-family: Hahmlet, serif;
+  margin-left: 20px; 
   
 }
+ 

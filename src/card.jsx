@@ -3,8 +3,14 @@ import React, { useState } from "react";
 export default function card() {
   const [useButton, setUseButton] = useState(false);
   return (
+    <>
+    <div className="text">
+            <h1 className="text1">Book Your Event.</h1>
+           <p>The price will be dicussed privately</p>
+    </div>
+
     <div className="card">
-      <h1>Booking an Event</h1>
+      <h1 className="ultra">Booking an Event</h1>
 
       <label for="name">Name:</label>
       <input type="text" id="name" name="name" required />
@@ -36,9 +42,9 @@ export default function card() {
               &times;
             </button>
 
-            <h1>Mecosono Booking Confirmation</h1>
+            <h1 className="ultra">Mecosono Booking Confirmation</h1>
 
-            <h2>Booking Details</h2>
+            <h2 className="h2">Booking Details</h2>
 
             <p>Client's Name: John Doe</p>
             <p>Occasion: Birthday Party</p>
@@ -57,5 +63,6 @@ export default function card() {
         </div>
       )}
     </div>
+    </>
   );
 }

@@ -1,11 +1,9 @@
-function Text() {
-    return (
-        <div className="text">
+export default function text(){
+
+<div className="text">
             <h1 className="text1">Book Your Event.</h1>
            <p>The price will be dicussed privately</p>
-        </div>
-        
-    );
+    </div>
+
 }
 
- export default Text;
